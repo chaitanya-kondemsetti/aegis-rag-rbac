@@ -1,0 +1,24 @@
+.venv/
+venv/
+env/
+
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# Generated ChromaDB data and local databases
+db/
+*.sqlite3
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+claude_desktop_config.local.json
+
+# Operating-system and editor metadata
+.DS_Store
+.vscode/
+.idea/

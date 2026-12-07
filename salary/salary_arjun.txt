@@ -1,0 +1,2 @@
+FICTIONAL DEMO DATA
+Salary record for Arjun Nair. Current annual salary: INR 18 lakh. Proposed hike for April 2027: 8 percent.
